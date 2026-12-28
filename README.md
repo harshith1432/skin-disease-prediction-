@@ -1,5 +1,7 @@
 # 🩺 DermaCare AI: Advanced Skin Disease Analysis
 
+[![CI](https://github.com/harshith1432/skin-disease-prediction-/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/skin-disease-prediction-/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 DermaCare AI is a professional healthcare application designed to provide preliminary skin disease identification using deep learning and clinical insights powered by LLMs. It features a modern glassmorphism dashboard, persistent history tracking with PostgreSQL, and a unique visual reference system for pattern matching.
 
 ---
